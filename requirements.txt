@@ -1,0 +1,8 @@
+flask
+flask_migrate
+flask_sqlalchemy
+pymysql
+jinja2
+secrets
+google-generativeai
+dotenv

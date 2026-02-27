@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[first_name] [last_name]'s Professional CV</title>
+    <style>
+        /* CSS STYLES */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+
+        /* Headings */
+        h1 {
+            color: #0077b5; /* LinkedIn Blue */
+            margin-bottom: 5px;
+            font-size: 2.2em;
+        }
+
+        h2 {
+            border-bottom: 2px solid #0077b5;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #0077b5;
+            font-size: 1.5em;
+        }
+
+        h3 {
+            color: #555;
+            font-size: 1.2em;
+            margin: 10px 0 5px 0;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            font-size: 0.9em;
+            margin-bottom: 20px;
+        }
+
+        .contact-info span {
+            margin-right: 15px;
+            white-space: nowrap; /* Keeps contact details on one line if possible */
+        }
+
+        /* Lists */
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 5px;
+        }
+
+        ul li {
+            margin-bottom: 15px;
+        }
+
+        /* Experience and Education Details */
+        .details-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .date-range {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .job-title, .degree-title {
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Skills/Achievements/Projects */
+        .skills-list, .achievements-list, .projects-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-item, .language-item {
+            background-color: #e9f7ff;
+            border: 1px solid #cceeff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+        
+        /* Recommendation */
+        .recommendation-box {
+            border-left: 5px solid #0077b5;
+            padding-left: 15px;
+            background-color: #f9f9f9;
+            margin: 15px 0;
+            padding: 10px 15px;
+        }
+        
+        .recommender-name {
+            font-weight: bold;
+            display: block;
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        
+        <h1>[first_name] [last_name]</h1>
+        
+        <div class="contact-info">
+            <span>📞 [phone_number]</span> 
+            <span>📧 <a href="mailto:[email_id]">[email_id]</a></span>
+            <span>🔗 <a href="[linkedin_id]" target="_blank">LinkedIn</a></span>
+            <span>🏠 [address]</span>
+            <span>🎂 Age: [age]</span>
+        </div>
+        
+        ---
+
+        <h2>Working Experience</h2>
+        <ul>
+            <li>
+                <div class="details-header">
+                    <span class="job-title">[post]</span>
+                    <span class="date-range">[joining_date] - [ending_date]</span>
+                </div>
+                <h3>[company_name]</h3>
+                <p>Years of Experience: **[years_of_experience]**</p>
+                </li>
+            </ul>
+        
+        ---
+
+        <h2>Educational Qualification</h2>
+        <ul>
+            <li>
+                <div class="details-header">
+                    <span class="degree-title">[degree]</span>
+                    <span class="date-range">[year]</span>
+                </div>
+                <h3>[institution]</h3>
+            </li>
+            </ul>
+        
+        ---
+
+        <h2>Skills & Projects</h2>
+
+        <h3>Technical & Soft Skills</h3>
+        <div class="skills-list">
+            <span class="skill-item">**[skill]** (Proficiency: [proficiency_level])</span>
+            </div>
+
+        <h3>Key Projects</h3>
+        <ul class="projects-list">
+            <li>**[projects]**: *[A brief description of the project and your role.]*</li>
+            </ul>
+
+        <h3>Languages Known</h3>
+        <div class="skills-list">
+            <span class="language-item">[languages_known]</span>
+            </div>
+        
+        ---
+
+        <h2>Achievements</h2>
+        <ul class="achievements-list">
+            <li>
+                **[title]**
+                <p>[description]</p>
+            </li>
+            </ul>
+        
+        ---
+
+        <h2>Recommendation</h2>
+        <div class="recommendation-box">
+            <p>"[rec_text]"</p>
+            <span class="recommender-name">-- [recommender_name]</span>
+        </div>
+        
+    </div>
+
+</body>
+</html>
